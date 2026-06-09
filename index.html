@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elixaris Digital | Building Intelligent, Secure Digital Enterprises</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            lightBg: '#F8FAFC',     /* Premium, clean light slate background */
+                            card: '#FFFFFF',        /* Pure white for distinct structural content modules */
+                            textDark: '#0F172A',    /* Crisp deep navy slate for strict professional readability */
+                            textMuted: '#475569',   /* Balanced mid slate for supporting corporate copy */
+                            accent: '#1D4ED8',      /* High-contrast professional enterprise blue */
+                            accentLight: '#EFF6FF'  /* Soft corporate blue background canvas tint */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-brand-lightBg text-brand-textDark font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="text-brand-accent text-3xl">
+                    <i class="fa-solid fa-cloud-bolt"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-black tracking-wider text-brand-textDark uppercase">Elixaris</span>
+                    <span class="text-xs tracking-widest text-brand-accent uppercase font-bold -mt-1">Digital</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide">
+                <a href="#about" class="text-brand-textMuted hover:text-brand-accent transition">About</a>
+                <a href="#value-prop" class="text-brand-textMuted hover:text-brand-accent transition">Why Us</a>
+                <a href="#capabilities" class="text-brand-textMuted hover:text-brand-accent transition">Capabilities</a>
+                <a href="#leadership" class="text-brand-textMuted hover:text-brand-accent transition">Team</a>
+                <a href="#footprint" class="text-brand-textMuted hover:text-brand-accent transition">Regions</a>
+            </nav>
+            <div>
+                <a href="#discovery" class="bg-brand-accent hover:bg-blue-800 text-white px-5 py-2.5 rounded-lg font-bold text-sm transition tracking-wide inline-block shadow-sm">
+                    Discovery Program
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden border-b border-slate-200 bg-white">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,#DBEAFE,transparent_50%)] opacity-60"></div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 py-16">
+            <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent bg-brand-accentLight border border-blue-200 px-4 py-1.5 rounded-full inline-block mb-6">
+                Next-Generation Technology Consulting & Transformation
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-brand-textDark mb-6 leading-tight">
+                Building Intelligent, Secure <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-indigo-700">Digital Enterprises</span>
+            </h1>
+            <p class="text-base sm:text-lg text-brand-textMuted max-w-3xl mx-auto mb-10 leading-relaxed font-medium">
+                Simplifying complex technology landscapes through secure cloud modernization, intelligent automation, enterprise AI, and cyber resilience.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 text-sm font-bold tracking-wide">
+                <a href="#capabilities" class="bg-brand-lightBg border border-slate-300 hover:border-brand-accent text-brand-textDark px-8 py-3.5 rounded-lg transition">
+                    Explore Capabilities
+                </a>
+                <a href="#discovery" class="bg-brand-accent hover:bg-blue-800 text-white px-8 py-3.5 rounded-lg transition shadow-md shadow-blue-600/10">
+                    Get Started
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-24 pt-8 border-t border-slate-200 text-left text-xs font-mono font-bold text-brand-textMuted">
+                <div><span class="text-brand-accent font-black">//</span> Enterprise AI</div>
+                <div><span class="text-brand-accent font-black">//</span> Microsoft Azure Cloud & AWS</div>
+                <div><span class="text-brand-accent font-black">//</span> Intelligent Automation</div>
+                <div><span class="text-brand-accent font-black">//</span> Cyber Security & Resilience</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">Strategic Context</span>
+                <h2 class="text-3xl font-black text-brand-textDark tracking-tight">The Enterprise Reality</h2>
+                <p class="mt-4 text-brand-textMuted leading-relaxed font-medium">
+                    Modern organizations are burdened by fragmented technical debt, ballooning cloud overheads, operational inefficiencies, and hyper-sophisticated security threats.
+                </p>
+                <blockquote class="mt-6 border-l-4 border-brand-accent pl-4 italic text-brand-textDark font-medium text-sm bg-brand-accentLight/50 p-4 rounded-r-lg">
+                    "Scaling Artificial Intelligence safely while ensuring architecture resilience requires more than isolated software choices—it demands deep integration engineering."
+                </blockquote>
+            </div>
+            
+            <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+                <div class="p-8 rounded-xl bg-brand-card border border-slate-200 shadow-sm hover:border-blue-300 transition">
+                    <div class="w-12 h-12 rounded-lg bg-brand-accentLight flex items-center justify-center mb-4 text-brand-accent">
+                        <i class="fa-solid fa-eye text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-textDark mb-2">Our Vision</h3>
+                    <p class="text-sm text-brand-textMuted leading-relaxed">
+                        To become the most trusted Digital Transformation and Cyber Resilience partner across Asia, enabling organizations to build intelligent, secure, and future-ready enterprises.
+                    </p>
+                </div>
+                <div class="p-8 rounded-xl bg-brand-card border border-slate-200 shadow-sm hover:border-blue-300 transition">
+                    <div class="w-12 h-12 rounded-lg bg-brand-accentLight flex items-center justify-center mb-4 text-brand-accent">
+                        <i class="fa-solid fa-bullseye text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-textDark mb-2">Our Mission</h3>
+                    <p class="text-sm text-brand-textMuted leading-relaxed">
+                        To simplify complex technology landscapes through secure cloud modernization, intelligent automation, enterprise AI, and cyber resilience—creating sustainable business value and long-term competitive advantage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="value-prop" class="py-24 bg-white border-t border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+            <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">Value Proposition</span>
+            <h2 class="text-3xl font-black text-brand-textDark tracking-tight mb-4">Why Organizations Partner With Us</h2>
+            <p class="text-brand-textMuted max-w-2xl mx-auto text-sm sm:text-base font-medium">
+                We are a next-generation technology consulting and transformation firm bridging the gap between high-level advisory and rigorous, secure engineering execution.
+            </p>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div class="p-6 rounded-xl bg-brand-lightBg border border-slate-200 flex flex-col justify-between hover:border-brand-accent transition shadow-sm bg-gradient-to-b from-white to-slate-50">
+                <div>
+                    <h3 class="font-bold text-brand-textDark mb-3 text-base flex items-center gap-2">
+                        <span class="text-xs text-brand-accent font-mono font-bold">01/</span> Outcome-Driven
+                    </h3>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Every engineering scope is tightly mapped to specific, measurable business KPIs and operational value from day one.</p>
+                </div>
+            </div>
+            <div class="p-6 rounded-xl bg-brand-lightBg border border-slate-200 flex flex-col justify-between hover:border-brand-accent transition shadow-sm bg-gradient-to-b from-white to-slate-50">
+                <div>
+                    <h3 class="font-bold text-brand-textDark mb-3 text-base flex items-center gap-2">
+                        <span class="text-xs text-brand-accent font-mono font-bold">02/</span> Automation-First
+                    </h3>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">We eliminate repetitive operational friction by baking declarative automation directly into codebases and runtime platforms.</p>
+                </div>
+            </div>
+            <div class="p-6 rounded-xl bg-brand-lightBg border border-slate-200 flex flex-col justify-between hover:border-brand-accent transition shadow-sm bg-gradient-to-b from-white to-slate-50">
+                <div>
+                    <h3 class="font-bold text-brand-textDark mb-3 text-base flex items-center gap-2">
+                        <span class="text-xs text-brand-accent font-mono font-bold">03/</span> Secure-by-Design
+                    </h3>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Security is never an afterthought or a wrapper. Defensive hardening is integrated from baseline architecture up to implementation.</p>
+                </div>
+            </div>
+            <div class="p-6 rounded-xl bg-brand-lightBg border border-slate-200 flex flex-col justify-between hover:border-brand-accent transition shadow-sm bg-gradient-to-b from-white to-slate-50">
+                <div>
+                    <h3 class="font-bold text-brand-textDark mb-3 text-base flex items-center gap-2">
+                        <span class="text-xs text-brand-accent font-mono font-bold">04/</span> Future-Ready
+                    </h3>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">AI enablement and cloud-native architecture paradigms are foundational components embedded into every modernization path.</p>
+                </div>
+            </div>
+            <div class="p-6 rounded-xl bg-brand-lightBg border border-slate-200 flex flex-col justify-between hover:border-brand-accent transition shadow-sm bg-gradient-to-b from-white to-slate-50">
+                <div>
+                    <h3 class="font-bold text-brand-textDark mb-3 text-base flex items-center gap-2">
+                        <span class="text-xs text-brand-accent font-mono font-bold">05/</span> End-to-End
+                    </h3>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">We handle the complete continuum: from discovery and strategic solution architecture to implementation and ongoing runtime optimization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="capabilities" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">Core Capabilities</span>
+            <h2 class="text-3xl font-black text-brand-textDark tracking-tight">Our Technical Execution Pillars</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-8 rounded-2xl bg-brand-card border border-slate-200 relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute top-0 right-0 p-4 font-mono text-xs text-slate-400 font-bold tracking-widest">PILLAR I</div>
+                <div class="text-brand-accent mb-4 text-2xl"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="text-xl font-bold text-brand-textDark mb-2">Core Pillar I: Enterprise AI</h3>
+                <p class="text-sm text-brand-textMuted mb-6">Transforming enterprise knowledge into live corporate intelligence. We help companies transition past fragmented chat components into contextual enterprise intelligence hubs that augment human knowledge and drive programmatic efficiencies safely.</p>
+                <h4 class="text-xs uppercase font-mono font-bold text-brand-accent tracking-wider mb-3 border-b border-slate-100 pb-2">Core Focus Areas</h4>
+                <ul class="space-y-2 text-xs text-brand-textMuted font-medium">
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Generative AI Solutions:</strong> Custom model fine-tuning and secure contextual embedding strategies.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Enterprise Knowledge Platforms:</strong> Unifying unorganized internal silos into coherent vector databases.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>AI Assistants & Agents:</strong> Purpose-built cognitive agents executing specialized system roles.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Intelligent Search:</strong> Highly accurate semantic retrieval architectures mapping intent to precise records.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>AI Governance:</strong> Establishing complete regulatory compliance structures for model safety.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Responsible AI Adoption:</strong> Data privacy controls, bias prevention frameworks, and transparent audit trails.</span></li>
+                </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-brand-card border border-slate-200 relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute top-0 right-0 p-4 font-mono text-xs text-slate-400 font-bold tracking-widest">PILLAR II</div>
+                <div class="text-brand-accent mb-4 text-2xl"><i class="fa-solid fa-cloud"></i></div>
+                <h3 class="text-xl font-bold text-brand-textDark mb-2">Core Pillar II: AWS & Microsoft Azure Cloud Engineering</h3>
+                <p class="text-sm text-brand-textMuted mb-6">Building scalable, highly-resilient cloud foundations. Our cloud practice focuses exclusively on maximizing deep architectural performance within corporate AWS / Microsoft Azure environments, driving seamless cloud transformations with total compliance.</p>
+                <h4 class="text-xs uppercase font-mono font-bold text-brand-accent tracking-wider mb-3 border-b border-slate-100 pb-2">Core Focus Areas</h4>
+                <ul class="space-y-2 text-xs text-brand-textMuted font-medium">
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Cloud Migration:</strong> Zero-downtime, lift-and-shift or replatforming execution paths to AWS / Azure.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Hybrid & Multi-Cloud Architecture:</strong> Linking legacy bare-metal infrastructure directly with Azure environments.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Cloud Governance:</strong> Strict subscription hierarchies, identity boundaries, and resource configuration limits.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Platform Modernization:</strong> Transitioning virtual machine dependencies into AWS / Azure PaaS and managed container runtimes.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Cost Optimization:</strong> Data-backed FinOps reviews to reduce wasteful over-provisioning spend.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Cloud-Native Engineering:</strong> Serverless frameworks, durable distributed workflows, and resilient storage tiers.</span></li>
+                </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-brand-card border border-slate-200 relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute top-0 right-0 p-4 font-mono text-xs text-slate-400 font-bold tracking-widest">PILLAR III</div>
+                <div class="text-brand-accent mb-4 text-2xl"><i class="fa-solid fa-gears"></i></div>
+                <h3 class="text-xl font-bold text-brand-textDark mb-2">Core Pillar III: Intelligent Automation</h3>
+                <p class="text-sm text-brand-textMuted mb-6">Creating self-operating modern enterprises. We transform delivery pipelines and underlying platforms by eliminating repetitive deployment tasks, implementing automated validation testing, and enabling self-healing operation configurations.</p>
+                <h4 class="text-xs uppercase font-mono font-bold text-brand-accent tracking-wider mb-3 border-b border-slate-100 pb-2">Core Focus Areas</h4>
+                <ul class="space-y-2 text-xs text-brand-textMuted font-medium">
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>DevOps Transformation:</strong> Modernizing cultural paradigms and toolchains for continuous elite delivery speed.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Platform Engineering:</strong> Creating standardized, frictionless Internal Developer Platforms (IDPs).</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Infrastructure as Code (IaC):</strong> Programmatic, auditable resource blueprints using Terraform, Bicep, or Ansible.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>CI/CD Automation:</strong> Secure build and release validation pipelines with integrated shift-left tests.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Kubernetes Modernization:</strong> Enterprise-grade orchestrations using production-scale AWS/Azure Kubernetes Service (AKS).</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-square-check text-brand-accent mt-0.5"></i> <span><strong>Intelligent Operations:</strong> Automated log telemetry parsing, systemic monitoring alerts, and self-healing fixes.</span></li>
+                </ul>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-brand-card border border-slate-200 relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute top-0 right-0 p-4 font-mono text-xs text-slate-400 font-bold tracking-widest">PILLAR IV</div>
+                <div class="text-brand-accent mb-4 text-2xl"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3 class="text-xl font-bold text-brand-textDark mb-2">Core Pillar IV: Cyber Security & Enterprise Resilience</h3>
+                <p class="text-sm text-brand-textMuted mb-6">Protecting technology innovation through ironclad defensive architecture. We embed deep technical perimeter controls across cloud asset tiers, keeping business runtimes highly functional, compliant, and thoroughly resilient against modern breach vectors.</p>
+                <h4 class="text-xs uppercase font-mono font-bold text-brand-accent tracking-wider mb-2 border-b border-slate-100 pb-2">Elite Production-Tested Leadership</h4>
+                <p class="text-xs text-brand-textMuted mb-4">Our active transformation frameworks are directly engineered and steered by security leaders backed by over 18+ years of dedicated enterprise and cloud defense experience. We align compliance with complex system modernization.</p>
+                <h4 class="text-xs uppercase font-mono font-bold text-brand-accent tracking-wider mb-3 border-b border-slate-100 pb-2">Strategic Framework & Tech Mastery</h4>
+                <ul class="space-y-2 text-xs text-brand-textMuted font-medium">
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-shield text-brand-accent mt-0.5"></i> <span><strong>Zero Trust Architecture:</strong> Isolation boundaries, network macro-segmentation, and strict authentication validation paths.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-shield text-brand-accent mt-0.5"></i> <span><strong>Cloud Security Governance:</strong> Advanced cloud identity controls, automated asset baseline posture scanning, and data encryption inside Azure.</span></li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-shield text-brand-accent mt-0.5"></i> <span><strong>Vulnerability & Incident Management:</strong> Continuous network attack surface scanning, priority threat detection, and real-time response playbooks.</span></li>
+                </ul>
+                <div class="mt-4 pt-3 border-t border-slate-100">
+                    <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-textMuted block mb-2">Certified Ecosystem Specialization</span>
+                    <div class="flex flex-wrap gap-1.5 text-[10px] font-mono font-bold text-brand-accent">
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">AWS / MS Azure Security</span>
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">Fortinet Security Fabrics</span>
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">Palo Alto Networks Platforms</span>
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">Threat Detection & Response (XDR)</span>
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">Security Governance & Compliance</span>
+                        <span class="bg-brand-accentLight px-2 py-0.5 rounded border border-blue-100">Cyber Resilience Operations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">The Technical Matrix</span>
+                <h2 class="text-2xl font-black text-brand-textDark tracking-tight">Delivering at the Intersection of Modernization & Safety</h2>
+            </div>
+            
+            <div class="overflow-x-auto rounded-xl border border-slate-200 bg-brand-lightBg shadow-sm">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-brand-textDark font-mono text-xs font-bold">
+                            <th class="p-4 w-1/2">Engineering & Modernization Depth</th>
+                            <th class="p-4 w-1/2">Cyber Security & Resilience Safeguards</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-xs sm:text-sm text-brand-textMuted font-medium">
+                        <tr>
+                            <td class="p-6 border-r border-slate-200 align-top bg-white">
+                                <span class="text-brand-textDark font-bold block mb-1 text-base">Cloud & AI Cohesive Ecosystems</span>
+                                Custom-built Generative AI solutions running natively inside dedicated, optimized AWS / Microsoft Azure core environments using unified Enterprise Knowledge Platforms.
+                            </td>
+                            <td class="p-6 align-top bg-white">
+                                <span class="text-brand-textDark font-bold block mb-1 text-base">Enterprise-Grade Security Foundations</span>
+                                Over 18+ years of production-tested cyber defense leadership establishing strict Zero Trust verification rings across internal data pipelines.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 border-r border-slate-200 align-top bg-white">
+                                <span class="text-brand-textDark font-bold block mb-1 text-base">Programmatic Infrastructure Automation</span>
+                                Eliminating platform variance completely through strict Infrastructure as Code (IaC), rapid Kubernetes orchestrations (AKS), and robust automated validation pipelines.
+                            </td>
+                            <td class="p-6 align-top bg-white">
+                                <span class="text-brand-textDark font-bold block mb-1 text-base">Vendor Ecosystem Integration Mastery</span>
+                                Advanced structural engineering across market-leading enterprise defense layers including Palo Alto Networks, Fortinet, and native Microsoft Azure Sentinel tools.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="leadership" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">Organizational Model</span>
+            <h2 class="text-3xl font-black text-brand-textDark tracking-tight mb-2">The Structural Pod Model: Built for Execution</h2>
+            <p class="text-sm text-brand-textMuted max-w-2xl mx-auto font-medium">
+                We have structured our leadership team into highly complementary operational pods. This model guarantees that executive client programs receive optimal oversight across high-level strategy, deep architecture design, and resilient delivery.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="border border-slate-200 bg-brand-card rounded-xl p-6 shadow-sm hover:border-blue-300 transition">
+                <div class="text-xs uppercase tracking-wider font-mono text-brand-accent border-b border-slate-100 pb-3 mb-4 font-extrabold flex justify-between items-center">
+                    <span>1. Strategy & Growth</span>
+                    <i class="fa-solid fa-chart-line text-xs"></i>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Vijayachander C</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Chief Strategy Officer</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Focuses on high-level executive advisory, digital governance frameworks, and large-scale corporate modernization initiatives.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Padmanaban S</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Director – Growth & Success</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Drives strategic customer partnerships, cross-market alliance ecosystems, and long-term delivery lifecycle alignment.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 bg-brand-card rounded-xl p-6 shadow-sm hover:border-blue-300 transition">
+                <div class="text-xs uppercase tracking-wider font-mono text-brand-accent border-b border-slate-100 pb-3 mb-4 font-extrabold flex justify-between items-center">
+                    <span>2. Cloud & AI Engineering</span>
+                    <i class="fa-solid fa-laptop-code text-xs"></i>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Anis R</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Chief Cloud Architect</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Specializes in deep AWS/MS Azure cloud adoptions, scalable hybrid platforms, and enterprise modernization blueprints.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Alagarasan R</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Director – Automation & AI</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Steers DevOps platform transformations, programmatic IaC engineering, and advanced enterprise AI implementation patterns.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border border-slate-200 bg-brand-card rounded-xl p-6 shadow-sm hover:border-blue-300 transition">
+                <div class="text-xs uppercase tracking-wider font-mono text-brand-accent border-b border-slate-100 pb-3 mb-4 font-extrabold flex justify-between items-center">
+                    <span>3. Infra & Resilience</span>
+                    <i class="fa-solid fa-server text-xs"></i>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Arun D</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Director – Infrastructure</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Oversees system infrastructure changes, operational governance compliance, and enterprise delivery risk mitigation.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-bold text-brand-textDark">Santhosh V</h4>
+                        <span class="text-[11px] font-semibold text-brand-accent bg-brand-accentLight px-2 py-0.5 rounded inline-block mb-1">Founder & Director – Cyber Security</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">Directs comprehensive enterprise cyber resilience strategy, Zero Trust models, and AWS/Azure environment security defenses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="footprint" class="py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-xs uppercase font-extrabold tracking-widest text-brand-accent font-mono block mb-2">Regional Footprint</span>
+                    <h2 class="text-3xl font-black text-brand-textDark tracking-tight mb-4">Regional Focus & Unified Delivery Framework</h2>
+                    <p class="text-sm text-brand-textMuted leading-relaxed mb-6 font-medium">
+                        Our framework pairs highly consultative local engagement leads based within primary regional business centers alongside centralized, scalable engineering pods.
+                    </p>
+                    <p class="text-sm text-brand-textMuted leading-relaxed font-medium">
+                        This operational balance guarantees complete transparency, high speed of communication, and cost-effective system deployments that map directly onto localized corporate context requirements.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6 font-mono font-bold">
+                    <div class="p-6 bg-brand-lightBg border border-slate-200 rounded-xl">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-accent block mb-3">// India Hubs</span>
+                        <div class="text-lg font-black text-brand-textDark space-y-1">
+                            <div>Chennai</div>
+                            <div>Coimbatore</div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-brand-lightBg border border-slate-200 rounded-xl">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-accent block mb-3">// Southeast Asia Footprint</span>
+                        <div class="text-lg font-black text-brand-textDark space-y-1">
+                            <div>Singapore</div>
+                            <div>Malaysia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="discovery" class="py-24 bg-gradient-to-b from-brand-lightBg to-white relative border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl sm:text-4xl font-black text-brand-textDark mb-4 tracking-tight uppercase">Let's Partner</h2>
+            <p class="text-base text-brand-textMuted max-w-2xl mx-auto mb-8 font-medium">
+                Ready to Build Your Future-Ready Enterprise? Engage our specialized engineering teams to unlock measurable business modernization without risking data security or compliance postures.
+            </p>
+            
+            <div class="bg-white border border-slate-200 p-8 rounded-2xl text-left shadow-xl max-w-2xl mx-auto relative overflow-hidden">
+                <div class="absolute top-0 inset-x-0 h-1.5 bg-brand-accent"></div>
+                <h3 class="text-xs font-extrabold uppercase font-mono tracking-widest text-brand-accent mb-4 pb-2 border-b border-slate-100">
+                    Initiate a Discovery Program
+                </h3>
+                <ul class="space-y-3 text-sm text-brand-textMuted font-bold mb-8">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-chevron-right text-brand-accent text-xs"></i> AWS, Microsoft Azure Security & Architecture Health Reviews</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-chevron-right text-brand-accent text-xs"></i> Enterprise AI Capability & Readiness Audits</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-chevron-right text-brand-accent text-xs"></i> Zero Trust Network Readiness Workshops</li>
+                </ul>
+                <div class="text-center">
+                    <a href="mailto:contact@elixaris.digital" class="bg-brand-accent hover:bg-blue-800 text-white font-bold text-sm px-6 py-3 rounded-lg transition inline-block w-full shadow-md shadow-blue-700/10 tracking-wide">
+                        Contact Our Pod Teams
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 border-t border-slate-950 py-12 text-xs text-slate-400 font-mono font-medium">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3 text-white font-bold">
+                <span class="text-blue-400 text-xl"><i class="fa-solid fa-cloud-bolt"></i></span>
+                <span>Transform. Automate. Innovate. Secure.</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-slate-300">
+                <span><i class="fa-solid fa-map-pin text-blue-400 mr-1"></i> India | Southeast Asia</span>
+                <a href="mailto:contact@elixaris.digital" class="hover:text-blue-400 transition"><i class="fa-solid fa-envelope text-blue-400 mr-1"></i> contact@elixaris.digital</a>
+                <a href="https://www.elixarisdigital.com" target="_blank" class="hover:text-blue-400 transition"><i class="fa-solid fa-globe text-blue-400 mr-1"></i> www.elixarisdigital.com</a>
+            </div>
+            <div class="text-slate-500">
+                &copy; 2026 Elixaris Digital. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
